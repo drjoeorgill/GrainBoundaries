@@ -8,4 +8,4 @@ df_1 = flag_boundary_particles(df, 2.0)
 
 plot_boundary_heatmap(df_1)
 
-#print(df_1.head())
+print(df_1.head())
